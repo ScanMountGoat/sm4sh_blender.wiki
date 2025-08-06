@@ -1,6 +1,12 @@
 ## Smash 4 Model (.nud)
 Exports the currently selected armature and meshes as a .nud model. 
 
+### Original Nud
+The path for the original .nud model is required for preserving data that can't be recreated on export. The addon assigns the path used for importing to an `original_nud` custom property on the armature to avoid needing to specify it for each export operation.
+
+### Meshes
+Meshes will be grouped into mesh groups for export based on their mesh name in Blender. Meshes within a group are sorted by their indices like "mesh.001" or "mesh.003". A mesh name without an index like "mesh" indicates the first mesh.
+
 ### Materials
 A material will be exported for each material assigned to each mesh. Smash 4 supports up to 4 materials, but only two materials are used in practice for some eye materials. Shader nodes with a label starting with "NU_" will export their values as material properties. Image texture nodes with indices as labels like "0" or "3" will export as material textures with the texture hash from the assigned image name like "40220005".
 
