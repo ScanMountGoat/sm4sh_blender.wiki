@@ -4,3 +4,4 @@ This addon provides [import](Import) and [export](Export) operations for various
 
 ## Resources
 - [sm4sh_lib](https://github.com/ScanMountGoat/sm4sh_lib) - file format and rendering library
+- [Sm4sh-Material-Research](https://github.com/ScanMountGoat/Sm4sh-Material-Research) - material and rendering documentation
