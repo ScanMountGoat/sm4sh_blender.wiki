@@ -2,4 +2,4 @@
 Import the model from the selected .nud file. The corresponding .nut and .vbn files should be in the same folder.
 
 ## Smash 4 Animation (.pac)
-Import all animations from the selected .pacfile. Import the nud model first and make sure the armature is selected. A separate action will be created for all the file's animations. The action can be selected by selecting the armature and then choosing an action from the dropdown in the Action Editor.
+Import all animations from the selected .pac file. Import the nud model first and make sure the armature is selected. A separate action will be created for all the file's animations. The action can be selected by selecting the armature and then choosing an action from the dropdown in the Action Editor.
