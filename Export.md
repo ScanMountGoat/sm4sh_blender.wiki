@@ -9,10 +9,10 @@ Exports a model.nut file by encoding all textures used by materials assigned to 
 
 All assigned image names or "TexID" should be valid hexadecimal hash with exactly 8 characters using the numbers 0-9 and the letters A-F like `4011000F`. Any valid hash will work, but names should follow in game conventions for character and slot naming to avoid conflicting with other textures.
 
-Edit the export settings for a particular Blender image in the sm4sh_blender tab of the Image Editor. Most textures are 2D and should use `BC3Unorm` with generated mipmaps enabled. Use `Rgba8Unorm` for textures that should not be compressed like gradient textures or low resolution sprite textures. 
+Edit the export settings for a particular Blender image in the sm4sh_blender tab of the Image Editor. Most textures are 2D and should use `BC3Unorm` with generated mipmaps enabled. Use `Rgba8Unorm` for textures that should not be compressed like gradient textures or low resolution sprite textures.  
 <img width="284" height="252" alt="image" src="https://github.com/user-attachments/assets/abd603a6-beaa-42a1-9ee0-bb9c29b49260" />
 
-Cube maps should use the `Cube` setting. Mipmap generation is currently disabled due to a bug in sm4sh_lib even if the `Mipmaps` option is checked. Cube map images should use a vertical layout with dimensions `w x (h*6)` with images for X+, X-, Y+, Y-, Z+, Z- stacked vertically.
+Cube maps should use the `Cube` setting. Mipmap generation is currently disabled due to a bug in sm4sh_lib even if the `Mipmaps` option is checked. Cube map images should use a vertical layout with dimensions `w x (h*6)` with images for X+, X-, Y+, Y-, Z+, Z- stacked vertically.  
 <img width="428" height="419" alt="image" src="https://github.com/user-attachments/assets/6ecb94f4-773d-4ae4-976d-ca93ebc3e47f" />
 
 ### Meshes
