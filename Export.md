@@ -15,6 +15,11 @@ Edit the export settings for a particular Blender image in the sm4sh_blender tab
 Cube maps should use the `Cube` setting. Mipmap generation is currently disabled for cube maps even if the `Mipmaps` option is checked. Cube map images should use a vertical layout with dimensions `w x (h*6)` with images for X+, X-, Y+, Y-, Z+, Z- stacked vertically.  
 <img width="428" height="419" alt="image" src="https://github.com/user-attachments/assets/6ecb94f4-773d-4ae4-976d-ca93ebc3e47f" />
 
+### Export metal.nud
+Export a generated metal.nud file. This setting is enabled by default to make ensure edits to fighter models have a correct metal.nud file. Disable this option when working with models that do not need a metal.nud like stages, items, trophies, etc.
+
+The metal.nud uses all the same data as the model.nud but replaces first material from each mesh with a metal box material. The generated metal material will use the standard metal box material values used by in game fighter models and preserve the normal map from the model.nud material if present.
+
 ### Meshes
 Meshes will be grouped into mesh groups for export based on their mesh name in Blender. Meshes within a group are sorted by their indices like "mesh.001" or "mesh.003". A mesh name without an index like "mesh" indicates the first mesh.
 
