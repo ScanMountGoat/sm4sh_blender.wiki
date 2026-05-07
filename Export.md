@@ -20,6 +20,10 @@ Export a generated metal.nud file. This setting is enabled by default to make en
 
 The generated metal.nud will use all the same data as the model.nud and replace the first material from each mesh with a metal box material. The generated metal material will use the standard metal box material values used by in game fighter models and preserve the normal map from the model.nud material if present.
 
+Each Blender material has metal.nud export settings in the sm4sh_blender section in the Properties editor. Only the settings from the first material will affect the metal.nud export.  
+<img width="401" height="272" alt="image" src="https://github.com/user-attachments/assets/4ed9d758-938d-4b97-b42c-0fc7fc1e73ae" />
+
+
 ### Meshes
 Meshes will be grouped into mesh groups for export based on their mesh name in Blender. Meshes within a group are sorted by their indices like "mesh.001" or "mesh.003". A mesh name without an index like "mesh" indicates the first mesh.
 
