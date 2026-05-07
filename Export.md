@@ -18,7 +18,7 @@ Cube maps should use the `Cube` setting. Mipmap generation is currently disabled
 ### Export metal.nud
 Export a generated metal.nud file. This setting is enabled by default to ensure edits to fighter models have a correct metal.nud file. Disable this option when working with models that do not need a metal.nud like stages, items, trophies, etc.
 
-The generated metal.nud will use all the same data as the model.nud and replace the first material from each mesh with a metal box material. The generated metal material will use the standard metal box material values used by in game fighter models and preserve the normal map from the model.nud material if present.
+The generated metal.nud will use all the same data as the model.nud and replace the first material from each mesh with a metal box material. The generated metal material will use the standard metal box material used by in game fighter models and preserve the normal map from the model.nud material if present.
 
 Each Blender material has metal.nud export settings in the sm4sh_blender section in the Properties editor. Only the settings from the first material will affect the metal.nud export.  
 <img width="401" height="272" alt="image" src="https://github.com/user-attachments/assets/4ed9d758-938d-4b97-b42c-0fc7fc1e73ae" />
